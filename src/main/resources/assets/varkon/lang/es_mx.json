@@ -1,0 +1,9 @@
+{
+  "entity.varkon.varkon": "Varkon, el Rey Forjador",
+  "entity.varkon.golem_obsidiana": "Gólem de obsidiana",
+  "entity.varkon.bruja_forja": "Bruja de la forja",
+  "item.varkon.martillo_forjador": "Martillo del Forjador",
+  "item.varkon.varkon_spawn_egg": "Generar Varkon",
+  "item.varkon.golem_spawn_egg": "Generar gólem de obsidiana",
+  "item.varkon.bruja_spawn_egg": "Generar bruja de la forja"
+}
